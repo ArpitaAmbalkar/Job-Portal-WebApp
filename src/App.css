@@ -1,0 +1,395 @@
+*{
+  box-sizing: border-box ;
+  margin: 0;
+  padding: 0;
+  
+}
+.mainpage{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 2rem;
+  
+}
+.mainpage h1{
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+.main-left{
+  display: flex;
+  flex-direction: column;
+  align-items:flex-start;
+  justify-content: center;
+  width: 50%;
+  
+  gap: 1rem;
+}
+.main-left p{
+  font-size: 1.2rem;
+
+}
+.btns{
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.btns button{
+  padding: 0.5rem 1rem;
+  margin-right: 1rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  width: max-content;
+  background-color: #007BFF;
+  color: white;
+  transition: background-color 0.3s ease;
+
+}
+.btns button:hover{
+  background-color: #0056b3;
+}
+.main-right{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+}
+.main-right img{
+  width: 100%;
+  height: auto;
+}
+
+
+/******SIGNUP PAGE********/
+.signup
+{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  background-color:#333;
+}
+.sign-main{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+  height: 80%;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.sign-left{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sign-right{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem;
+  min-width: 300px;
+  width: 100%;
+  padding: 2rem;
+  
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.sign-left video{
+  width: 70%;
+  border-radius: 9px;
+}
+.sign-right h1{
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  align-self: center;
+}
+.sign-right{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: flex-start;
+  width: 100%;
+
+}
+.sign-right input{
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.sign-right button{
+  padding: 0.5rem 1rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  background-color: #28a745;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+.sign-right button:hover{
+  background-color: #218838;
+}
+
+
+
+/**********NAVBAR*********/
+
+.navbar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  font-family: Arial, sans-serif;
+  background-color: rgba(0, 0, 0, 0.7);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  color: white;
+  position: fixed;
+  height: 80px;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+
+}
+.nav-right{
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 1rem;
+}
+.nav-right li{
+ 
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+.nav-right li:hover{
+  color: #007BFF;
+}
+.nav-right button{
+
+  height: 49px;
+  width: 49px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+.nav-right img{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.nav-left h2{
+
+  font-size: 1.5rem;
+}
+
+
+/*********PROFILE PAGE*********/
+.profile{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  background-color:#333;
+}
+.profile-card h2{
+
+  margin-bottom: 1rem;
+  text-align: center;
+  align-self: center;
+}
+.profile-card{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 2rem;
+  justify-content: center;
+  min-width: 400px;
+  width: 40%;
+  height: 70%;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  gap: 1rem;
+}
+.profile-card input{
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.profile-card button{
+  padding: 0.5rem 1rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  background-color: #007BFF;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+
+
+/**********ADD JOB PAGE*********/
+.addjob{
+  padding-top: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: max-content;
+  width: 100%;
+  background-color:#333;
+}
+.addjob-card{
+  display: flex;
+  padding: 2rem;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 400px;
+  width: 40%;
+  height: 90%;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  gap: 1rem;
+}
+.addjob-card h2{
+  margin-bottom: 1rem;
+  text-align: center;
+  align-self: center;
+}
+.addjob-card input, .addjob-card textarea{
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.addjob-card button{
+  padding: 0.5rem 1rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  background-color: #28a745;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+.addjob-card button:hover{
+  background-color: #218838;
+}
+.addjob-card select{
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+
+
+/**********VIEW JOB PAGE*********/
+.viewjob{
+  padding-top: 100px;
+  min-height: 100vh;
+  height: max-content;
+  width: 100%;
+  background-color:#333;
+
+}
+.job-card{
+  display: flex;
+  padding: 2rem;
+  
+  width: 100%;
+  min-height: 100vh;
+  max-height: max-content;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.viewjob h2{
+  text-align: center;
+  color: white;
+  padding-top: 2rem;
+  margin-bottom: 2rem;
+}
+.viewjob p{
+  text-align: center;
+  color: white;
+}
+.job-list{
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.job-item{
+  padding: 1rem;
+  width: 320px;
+  height: max-content;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  gap:5px;
+
+}
+.job-item label{
+  display: flex;
+  justify-content: space-between;
+}
+.job-item input{
+  height:25px;
+  border-radius: 5px;
+  padding: 5px;
+}
+.job-item textarea{
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.job-card h3{
+  margin-bottom: 0.5rem;
+}
+.job-card p{
+  font-size: 1rem;
+  color: black;
+  margin: 0.5rem 0;
+}
+.job-card button{
+  padding: 0.5rem 1rem;
+
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  background-color: #007BFF;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+.job-btns{
+  display: flex;
+  gap: 1rem;
+}
+.job-card button:hover{
+  background-color: #0056b3;
+}
